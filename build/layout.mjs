@@ -114,7 +114,7 @@ ${p.lcp ? `  <link rel="preload" as="image" imagesrcset="${p.lcp.srcset}" images
   <link rel="icon" href="favicon-32.png" sizes="32x32"/>
   <link rel="icon" href="favicon.ico"/>
   <link rel="apple-touch-icon" href="apple-touch-icon.png"/>
-  <link rel="stylesheet" href="css/ironworks.css"/>
+  <link rel="stylesheet" href="css/ironworks.min.css"/>
 </head>
 <body data-funnel="${p.funnel || 'general'}">
 `;
@@ -164,7 +164,8 @@ const ICON_IG = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" str
 
 export function footer(p) {
   const a = F.address;
-  const scripts = ['js/ironworks.js', ...(p.scripts || [])].map((s) => `<script src="${s}"></script>`).join('\n');
+  // Pages load the minified copies written by build/minify.mjs; the readable sources stay in js/.
+  const scripts = ['js/ironworks.js', ...(p.scripts || [])].map((s) => `<script src="${s.replace(/\.js$/, '.min.js')}"></script>`).join('\n');
   return `
 <footer class="foot">
   <div class="shell">
@@ -209,7 +210,7 @@ export function footer(p) {
   </div>
   <div class="foot-bottom">
     <div class="shell">
-      <p>&copy; ${new Date().getFullYear()} ${esc(F.name)} · All Rights Reserved</p>
+      <p>&copy; ${new Date().getFullYear()} ${esc(F.name)} · All Rights Reserved · <a href="privacy.html">Privacy</a></p>
       <p>Built by Novus AG Media</p>
     </div>
   </div>

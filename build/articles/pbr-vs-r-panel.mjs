@@ -36,5 +36,5 @@ export default article({
     ['Can I mix PBR and R-panel on the same roof?', 'The overlaps are built differently, so they’re not meant to lap into each other. Send the job details and we’ll look at what’s on the building.'],
     ['Is PBR stronger than R-panel?', 'The purlin bearing leg supports the overlap, which is why PBR is common on commercial roofs. Actual load ratings depend on the gauge, the panel maker, and the building design.'],
   ],
-  related: [R.PANELS, R.PANEL_ORDER, R.CONTRACTORS],
+  related: [R.PANELS, R.AG_VS_PBR, R.PANEL_ORDER, R.CONTRACTORS],
 });

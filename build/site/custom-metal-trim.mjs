@@ -25,5 +25,5 @@ export default page({
     ['p', `${F.hours.pickup}: ${F.hours.text}. ${F.delivery}.`],
     ['p', `Contractors: send the job through the [${OFFER.contractor.name}](${OFFER.contractor.href}).`],
   ],
-  related: [R.PANELS, R.PANEL_ORDER, R.CONTRACTORS],
+  related: [R.PANELS, R.AG_VS_PBR, R.PANEL_ORDER, R.CONTRACTORS],
 });

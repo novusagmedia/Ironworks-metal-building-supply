@@ -42,8 +42,8 @@ function responsive(html, file) {
 // ---------- pages whose body is hand-built markup ----------
 const pages = [
   {
-    file: 'index.html', title: `${F.name} | Morrill, NE`,
-    desc: 'Metal buildings, 26 gauge PBR panels, and custom trim from Morrill, NE. Design your building in 3D, then talk to a real builder.',
+    file: 'index.html', title: 'Steel Buildings & Metal Building Kits | Ironworks Morrill NE',
+    desc: 'Steel buildings, metal building kits, post-frame buildings, and 26 gauge PBR panels from Morrill, NE. Design your building in 3D, then talk to a real builder.',
     ogImage: 'Real_pictures/9.webp', body: body('index').replace('<!-- GOOGLE_REVIEWS -->', googleReviews()),
     // The hero photo is the largest thing on the first screen; preloading it is what gets it on screen first.
     lcp: { src: 'Real_pictures/9.webp', sizes: '100vw' },

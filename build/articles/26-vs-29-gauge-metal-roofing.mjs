@@ -34,5 +34,5 @@ export default article({
     ['Is 26 gauge thicker than 29 gauge?', 'Yes. With steel gauge, a lower number means thicker metal.'],
     ['Do I need 26 gauge for my building?', 'It depends on the building, the spec, and what’s already on site. Send the job details and we’ll review it.'],
   ],
-  related: [R.PANELS, R.PANEL_ORDER, R.CONTRACTORS],
+  related: [R.PANELS, R.AG_VS_PBR, R.PANEL_ORDER, R.CONTRACTORS],
 });

@@ -1,6 +1,6 @@
 import { F, OFFER } from '../facts.mjs';
 import { page, R } from '../blocks.mjs';
-import { phoneLink } from './_shared.mjs';
+import { phoneLink, andList } from './_shared.mjs';
 
 export default page({
   slug: 'scottsbluff-gering-morrill',
@@ -24,11 +24,17 @@ export default page({
     ['h2', 'What we supply'],
     ['icons', [
       ['Panels and trim', `[Metal roofing & siding panels](${R.PANELS[0]}) and [custom trim](${R.TRIM[0]}).`],
-      ['Buildings', `[Post-frame](${R.POST_FRAME[0]}), [cold-form steel](${R.COLD_FORM[0]}), and [red iron](${R.RED_IRON[0]}).`],
+      ['Buildings', `[Post-frame buildings and pole barns](${R.POST_FRAME[0]}), [cold-form metal building kits](${R.COLD_FORM[0]}), and [red iron steel buildings](${R.RED_IRON[0]}).`],
       ['Doors and windows', `[${F.doorsWindows.garage} and ${F.doorsWindows.windows}](${R.DOORS[0]}).`],
     ]],
+    ['h2', 'Steel and metal buildings near Scottsbluff'],
+    ['p', `Ironworks supplies and installs steel buildings, metal building kits, and post-frame buildings for ${andList(F.markets)}. Lay out the building in the [3D designer](3d-designer.html), then Spencer’s team calls to go over the details and meets with you in person. Panels and trim are rolled on our own sheet-metal roller in Morrill.`],
+    ['figure', ['Real_pictures/12.webp', 'Red gambrel barn with metal roof', 'Post-frame barn']],
     ['h2', 'Hours and contact'],
     ['p', `${F.hours.text}. ${F.hours.closed}. Call ${phoneLink}. Contractors: send a job through the [${OFFER.contractor.short}](${OFFER.contractor.href}).`],
   ],
-  related: [R.PANELS, R.POST_FRAME, R.PROJECTS],
+  related: [R.POST_FRAME, R.COLD_FORM, R.RED_IRON, R.PROJECTS],
+  // The local service, tied to the one business entity on the homepage. No aggregateRating, ever.
+  schemaExtra: [{ '@context': 'https://schema.org', '@type': 'Service', name: 'Metal building supply', serviceType: 'Metal building supply',
+    provider: { '@id': `${F.domain}/#business` }, areaServed: F.markets.map((c) => ({ '@type': 'City', name: `${c}, NE` })) }],
 });

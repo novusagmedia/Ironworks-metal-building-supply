@@ -339,6 +339,9 @@ a.trust-item:active{opacity:.7}
 .foot-bottom{margin-top:56px;border-top:1px solid var(--line-dark)}
 .foot-bottom .shell{display:flex;justify-content:space-between;gap:16px;padding-top:22px;padding-bottom:26px;grid-template-columns:none}
 .foot-bottom p{font-family:var(--fc);font-weight:500;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--fog)}
+.foot-bottom a{text-decoration:underline;text-underline-offset:3px;transition:color .25s var(--ease)}
+.foot-bottom a:hover{color:var(--gold)}
+.foot-bottom a:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
 
 /* ---------- PAGE HERO (inner pages) ---------- */
 .page-hero{position:relative;background:var(--ink);color:#fff;padding:calc(96px + clamp(40px,7vh,80px)) 0 clamp(48px,8vh,90px);overflow:hidden}

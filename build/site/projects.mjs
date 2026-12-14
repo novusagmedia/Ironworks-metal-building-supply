@@ -30,6 +30,12 @@ export default page({
       ['Real_pictures/8.webp', 'Steel framing crew on site', 'Steel erection'],
       ['Real_pictures/13.webp', 'Steel frame close-up under overcast sky', 'Steel frame close-up'],
     ]],
+    ['h2', 'By building type'],
+    ['list', [
+      'Post-frame: shops, barns, a red gambrel barn, and a barndominium. See [post-frame buildings and pole barns](post-frame-buildings.html).',
+      'Cold-form steel: framing, a hillside build, interior panels, and the erection crew at work. See [cold-form metal building kits](cold-form-steel-kits.html).',
+      'Larger commercial or industrial building? See [red iron steel buildings](red-iron-buildings.html).',
+    ]],
     ['p', `Planning something similar? Start a [${OFFER.building.name}](${OFFER.building.href}) or [lay it out in 3D](3d-designer.html).`],
   ],
   related: [R.POST_FRAME, R.COLD_FORM, R.RED_IRON],

@@ -58,6 +58,7 @@ const CTA = {
 };
 
 // Related links are defined once as constants and passed by reference.
+// Building card titles use the words buyers search (Semrush review 2026-12-14); nav labels stay short.
 export const R = {
   CONTRACTORS: [OFFER.contractor.href, OFFER.contractor.name, 'Send an active or upcoming job for review.'],
   FIT_CHECK: [OFFER.building.href, OFFER.building.name, 'Tell us about your building project.'],
@@ -65,9 +66,9 @@ export const R = {
   PANELS: ['metal-roofing-panels.html', 'Metal Roofing & Siding Panels', 'PBR, AG, and R-panel. PBR in 26 gauge.'],
   TRIM: ['custom-metal-trim.html', 'Custom Metal Trim', 'Trim rolled on our own sheet-metal roller.'],
   DOORS: ['garage-doors-windows.html', 'Garage Doors & Windows', 'Midland Garage Doors and Gerkin Windows.'],
-  POST_FRAME: ['post-frame-buildings.html', 'Post-Frame Buildings', 'Ag barns, shops, garages, and storage.'],
-  COLD_FORM: ['cold-form-steel-kits.html', 'Cold-Form Steel Kits', 'Steel framing kits for commercial and residential builds.'],
-  RED_IRON: ['red-iron-buildings.html', 'Red Iron Buildings', 'Structural steel for larger commercial builds.'],
+  POST_FRAME: ['post-frame-buildings.html', 'Post-Frame Buildings & Pole Barns', 'Ag barns, shops, garages, and storage.'],
+  COLD_FORM: ['cold-form-steel-kits.html', 'Cold-Form Metal Building Kits', 'Steel framing kits for commercial and residential builds.'],
+  RED_IRON: ['red-iron-buildings.html', 'Red Iron Steel Buildings', 'Structural steel for larger commercial builds.'],
   PROJECTS: ['projects.html', 'Projects', 'Real buildings across the region.'],
   FAQ: ['faq.html', 'Questions & Answers', 'Hours, delivery, colors, pricing, and more.'],
   PANEL_ORDER: ['what-you-need-to-order-metal-panels.html', 'What You Need to Order Metal Panels', 'The nine details to send.'],

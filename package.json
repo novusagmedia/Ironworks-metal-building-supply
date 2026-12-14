@@ -5,7 +5,7 @@
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "build": "node build/resize.mjs && node build/build.mjs",
+    "build": "node build/resize.mjs && node build/minify.mjs && node build/build.mjs",
     "resize": "node build/resize.mjs",
     "verify": "node build/verify.mjs",
     "indexnow": "node build/indexnow.mjs"
@@ -17,5 +17,8 @@
   "dependencies": {
     "puppeteer": "^25.1.0",
     "sharp": "^0.35.3"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2"
   }
 }

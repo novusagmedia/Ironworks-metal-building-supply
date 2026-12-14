@@ -4,3 +4,5 @@ temporary screenshots/
 Real_video/
 new-inspo-web/
 _*.mjs
+# The shared page templates are part of the build: every machine must build from the same copy.
+!build/site/_*.mjs
